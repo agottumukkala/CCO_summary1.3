@@ -1,0 +1,92 @@
+{
+  "byQuarter": {
+    "2027-Q3": {
+      "generatedAt": "2026-10-21T17:43:06.309Z",
+      "model": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 1799,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1776,
+        "output_tokens_details": {
+          "thinking_tokens": 1047
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "fyq": "2027-Q3",
+      "basis": "net",
+      "items": [
+        {
+          "section": "live",
+          "title": "Ship+MSD Within $8.5M of Target",
+          "body": "Semtech-wide Ship+MSD is $413.98M against the $422.5M net target, leaving $8.52M still needed from turns with 87 of 91 days elapsed. ISC is the main gap, $8.77M short at $97.49M versus $106.26M. AMW is $1.67M short and SPP $0.37M short. SIP is $2.29M over target, which offsets part of that. CRD backlog of $339.94M gives 167.9% coverage."
+        },
+        {
+          "section": "priorRev",
+          "title": "Q2 Baseline Led by SIP and AMW",
+          "body": "Q2 FY27 net revenue was $332.43M, with SIP ($124.26M) and AMW ($117.3M) together contributing most of it. ISC added $88.79M and SPP $2.08M. Q3 Ship+SNI to date is $369.56M, already $37.13M above that total. SIP (+$20.78M) and AMW (+$13.2M) account for most of the increase, while ISC is up only $2.85M."
+        },
+        {
+          "section": "backlogIC",
+          "title": "IC Backlog Covered Target at Quarter Start",
+          "body": "IC began the quarter with $321.75M of MSD backlog, enough that Ship+MSD of $316.49M exceeds the $316.24M target by $0.25M. CRD backlog of $490.08M is 155% of target. SIP is the main driver, with $188.07M MSD and $330.97M CRD, about two-thirds of IC CRD. Wireless ($84.27M) and AMS ($65.45M) add smaller cushions."
+        },
+        {
+          "section": "backlogRM",
+          "title": "R+M Started Short, Reliant on Turns",
+          "body": "R+M opened the quarter with $36.66M of MSD backlog and $94.23M of CRD backlog, 88.7% of the $106.26M target. Ship+MSD of $97.49M left $8.77M to come from turns, so unlike IC it had no cushion. Modules holds most of the backlog ($76.35M CRD, about 81%), while Routers contributes $17.89M, so Modules conversion matters most for this gap."
+        }
+      ]
+    },
+    "2027-Q4": {
+      "generatedAt": "2026-10-27T17:47:01.116Z",
+      "model": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 3583,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1792,
+        "output_tokens_details": {
+          "thinking_tokens": 986
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "fyq": "2027-Q4",
+      "basis": "net",
+      "items": [
+        {
+          "section": "live",
+          "title": "Ship+MSD Covers 87% of Net Target",
+          "body": "At day 2 of 98, Semtech Ship+MSD of $429.0M net covers 87.1% of the $492.3M net target, leaving $63.3M of required turns. Nearly all of it is MSD backlog, since shipped plus SNI is only $6.4M. AMW is already above target ($147.0M vs $132.8M), while SIP ($185.2M vs $234.7M) and ISC ($89.1M vs $116.8M) hold the gap. Coverage including live CRD backlog of $893.4M is 182.8%, and SIP carries $575.7M of that backlog."
+        },
+        {
+          "section": "priorRev",
+          "title": "SIP Drove Q3 FY27 Revenue Growth",
+          "body": "Q3 FY27 net revenue was $410.0M, up from $332.4M in Q2 FY27. SIP was the largest CBU at $179.5M (43.8% share) and grew 44.4% QoQ, contributing $55.2M of the $77.6M total increase. AMW ($132.2M, +12.7%) and ISC ($95.7M, +7.7%) also grew but more slowly, so mix shifted toward SIP."
+        },
+        {
+          "section": "backlogIC",
+          "title": "IC Backlog Concentrated in SIP",
+          "body": "IC beginning-of-quarter CRD backlog of $763.4M net is 203.3% of the $375.6M target, with MSD backlog of $349.9M. SIP dominates at $576.9M of CRD (about 76% of IC) and $203.0M of MSD. SPP is the thinnest segment at $16.7M CRD and $7.7M MSD, and AMS ($65.8M CRD) is also modest."
+        },
+        {
+          "section": "backlogRM",
+          "title": "ISC Backlog Coverage Is Thinner",
+          "body": "R+M beginning-of-quarter CRD backlog of $131.2M net covers 112.3% of the $116.8M target, well below IC's 203.3%. Modules carries the book at $104.4M CRD and $62.9M MSD, versus $26.8M and $18.0M for Routers. Live by BU, IRT is the laggard at $22.5M Ship+MSD against a $36.0M target, while IMB ($34.0M vs $27.7M) and IMG ($32.6M vs $30.0M) are above their targets."
+        }
+      ]
+    }
+  }
+}

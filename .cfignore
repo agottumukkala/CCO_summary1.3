@@ -1,0 +1,10 @@
+node_modules/
+.env
+data/
+.git/
+.gitignore
+mta.yaml
+approuter/
+*.log
+.DS_Store
+README.md

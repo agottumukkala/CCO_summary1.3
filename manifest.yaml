@@ -1,0 +1,13 @@
+applications:
+  - name: cco-summary
+    memory: 256M
+    # Same fix as poc-cockpit / gm-summary: @sap/hana-client bundles prebuilt
+    # native binaries for every platform, which alone made the unpacked
+    # droplet too big for a 256M container ("Cannot mkdir: No space left on
+    # device" during droplet extraction, before Node even starts).
+    disk_quota: 512M
+    buildpacks:
+      - nodejs_buildpack
+    path: .
+    services:
+      - hana-readonly

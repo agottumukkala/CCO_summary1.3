@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Semtech CCO Summary</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="hdr">
+    <div class="hdr-row">
+      <div class="hdr-text">
+        <h1>Semtech Executive Cockpit</h1>
+        <p class="hdr-sub">CCO Summary</p>
+      </div>
+      <div class="hdr-controls">
+        <label class="sr-only" for="fyqSelect">Fiscal quarter</label>
+        <select class="select" id="fyqSelect" disabled>
+          <option>Loading&hellip;</option>
+        </select>
+        <div class="toggle" id="modeToggle" role="group" aria-label="Gross or net">
+          <button type="button" id="grossBtn" aria-pressed="false">Gross</button>
+          <button type="button" id="netBtn" aria-pressed="true">Net</button>
+        </div>
+        <span class="chip" id="chipBadge" hidden></span>
+        <span class="chip chip-quiet" id="chipAsOf" hidden></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+
+    <div class="state" id="stateLoading">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Loading the quarter&hellip;</p>
+    </div>
+
+    <div class="state state-error" id="stateError" role="alert" hidden>
+      <p class="state-title">Couldn't load the CCO summary.</p>
+      <p class="state-body" id="errorBody"></p>
+      <button class="btn" id="retryBtn" type="button">Try again</button>
+    </div>
+
+    <div class="state" id="stateEmpty" hidden>
+      <p class="state-title">No data for this quarter.</p>
+      <p class="state-body">The view returned no rows for AMW, ISC, SIP or SPP. Pick a different quarter above.</p>
+    </div>
+
+    <!-- Everything inside #content is built by app.js on each render. -->
+    <div class="content" id="content" hidden></div>
+
+    <footer class="footer" id="footer" hidden>
+      <div>Semtech and the Semtech logo are registered trademarks or service marks of Semtech Corporation or its subsidiaries.</div>
+      <div id="footerCopyright"></div>
+    </footer>
+  </main>
+
+  <script src="/vendor/chart.umd.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

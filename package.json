@@ -1,0 +1,20 @@
+{
+  "name": "cco-summary",
+  "version": "1.0.0",
+  "description": "CCO Summary dashboard — live Ship+MSD, IC / R+M backlog, CRD backlog by quarter, bookings crawl, pipeline performance and DOI. Node.js + HANA Cloud + BTP CF",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@fontsource/titillium-web": "^5.0.0",
+    "@sap/hana-client": "^2.20.20",
+    "@sap/xsenv": "^5.4.0",
+    "chart.js": "^4.4.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
